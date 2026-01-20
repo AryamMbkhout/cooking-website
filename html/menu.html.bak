@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>My frist page</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine0/style.css" />
+	<script type="text/javascript" src="engine0/jquery.js"></script>
+	<!-- End WOWSlider.com HEAD section --></head>
+    <body>
+    <header>
+        <div class="logo"><h3>FOOD</h3></div>
+            <nav>
+                <ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="menu.html">menu</a></li>
+<li><a href="login.html">login</a></li>
+</ul>
+    </nav>
+        </header>
+        <main>
+            <section class="menu-intro">
+                <h2>Our Delicious menu</h2>
+                <p>Explore a variety of tasty recipes prepared with love and fresh ingredients
+	<!-- Start WOWSlider.com BODY section --> <!-- add to the <body> of your page -->
+	<div id="wowslider-container0">
+	<div class="ws_images"><ul>
+		<li><img src="data0/images/1b1ead9aa8caeec6a7dd7ea0d2d7e0bc.jpg" alt="10$" title="10$" id="wows0_0"/></li>
+		<li><img src="data0/images/1cba2c21c7c2eed9a9dc226c3a5f7f4a.jpg" alt="30$" title="30$" id="wows0_1"/></li>
+		<li><img src="data0/images/2d1d25aa37ae3ef2c0ead578f9305fc2.jpg" alt="22$" title="22$" id="wows0_2"/></li>
+		<li><img src="data0/images/3ec9fe32c6217014789b5f42e2343f47.jpg" alt="23$" title="23$" id="wows0_3"/></li>
+		<li><img src="data0/images/6f5eab163e8eae1a2b0ac1c61cb82523.jpg" alt="3$" title="3$" id="wows0_4"/></li>
+		<li><img src="data0/images/7db12a0028bb0919fa1a1ec5b511bff4.jpg" alt="7$" title="7$" id="wows0_5"/></li>
+		<li><img src="data0/images/9b98c7ec8a35300f627cad7047c9563e.jpg" alt="20$" title="20$" id="wows0_6"/></li>
+		<li><img src="data0/images/9d1eca99d91ffbdb1241da755246fde7.jpg" alt="24$" title="24$" id="wows0_7"/></li>
+		<li><img src="data0/images/32f8ea81afa188567ce556c4cf1d22db.jpg" alt="30$" title="30$" id="wows0_8"/></li>
+		<li><a href="http://wowslider.net"><img src="data0/images/316a1595cad795db1970230ad94c6442.jpg" alt="javascript carousel" title="free" id="wows0_9"/></a></li>
+		<li><img src="data0/images/480269854ed748880cd913743dce3218.jpg" alt="25$" title="25$" id="wows0_10"/></li>
+	</ul></div>
+	<div class="ws_bullets"><div>
+		<a href="#" title="10$"><span><img src="data0/tooltips/1b1ead9aa8caeec6a7dd7ea0d2d7e0bc.jpg" alt="10$"/>1</span></a>
+		<a href="#" title="30$"><span><img src="data0/tooltips/1cba2c21c7c2eed9a9dc226c3a5f7f4a.jpg" alt="30$"/>2</span></a>
+		<a href="#" title="22$"><span><img src="data0/tooltips/2d1d25aa37ae3ef2c0ead578f9305fc2.jpg" alt="22$"/>3</span></a>
+		<a href="#" title="23$"><span><img src="data0/tooltips/3ec9fe32c6217014789b5f42e2343f47.jpg" alt="23$"/>4</span></a>
+		<a href="#" title="3$"><span><img src="data0/tooltips/6f5eab163e8eae1a2b0ac1c61cb82523.jpg" alt="3$"/>5</span></a>
+		<a href="#" title="7$"><span><img src="data0/tooltips/7db12a0028bb0919fa1a1ec5b511bff4.jpg" alt="7$"/>6</span></a>
+		<a href="#" title="20$"><span><img src="data0/tooltips/9b98c7ec8a35300f627cad7047c9563e.jpg" alt="20$"/>7</span></a>
+		<a href="#" title="24$"><span><img src="data0/tooltips/9d1eca99d91ffbdb1241da755246fde7.jpg" alt="24$"/>8</span></a>
+		<a href="#" title="30$"><span><img src="data0/tooltips/32f8ea81afa188567ce556c4cf1d22db.jpg" alt="30$"/>9</span></a>
+		<a href="#" title="free"><span><img src="data0/tooltips/316a1595cad795db1970230ad94c6442.jpg" alt="free"/>10</span></a>
+		<a href="#" title="25$"><span><img src="data0/tooltips/480269854ed748880cd913743dce3218.jpg" alt="25$"/>11</span></a>
+	</div></div><div class="ws_script" style="position:absolute;left:-99%"><a href="http://wowslider.net">responsive slider</a> by WOWSlider.com v9.0</div>
+	<div class="ws_shadow"></div>
+	</div>	
+	<script type="text/javascript" src="engine0/wowslider.js"></script>
+	<script type="text/javascript" src="engine0/script.js"></script>
+	<!-- End WOWSlider.com BODY section --></p>
+            </section>
+        </main>
+        <footer>
+    <p>&copy;2026 FOOD Website</p>
+        </footer>
+        </body>
+        </html>

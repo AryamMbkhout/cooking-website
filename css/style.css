@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/*index*/
+body{
+width: 100%;
+height: 100vh;
+    background-color:#fafafa;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+header{
+display: flex; 
+justify-content: space-between;
+align-items: center;
+/* padding: 20px 8%;  */
+padding: 20px 4% 20px 8%;
+}
+header nav{
+    flex: 1;
+    display: flex;
+    justify-content:flex-end;
+    margin-right:-20px ;
+}
+header nav ul li {
+display:flex;
+padding: 0 0;
+}
+header nav ul{
+ margin-top:10px; 
+ display: flex;
+    list-style: none;
+    gap: 60px; 
+} 
+header nav ul li a{
+    /* padding: 0 20px; */
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: corol 0.3s;
+
+}
+header nav ul li a:hover{
+    color: #ac1d0e;
+}
+main{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+
+}
+.content-area{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap:25px;
+}
+.content-area h1{
+    
+    font-size:48px;
+    line-height:1.1;/* space between الس*/
+    color: #222;
+    margin-bottom:0px;/* الغينا المسافة تماما من تحت العن*/
+
+}
+.content-area h1 span{
+    color:#ac1d0e;
+    display:block;
+    margin-bottom: 0px;
+    width: 100%;
+}
+.content-area p{
+    
+    margin-top: 0px;
+    color: #060606;
+    max-width:500px;
+    line-height:28px;
+    font-size: 18px;
+font-weight: bold;
+}
+.content-area button{
+    background-color: #ac1d0e;
+    width:fit-content;
+    padding: 16px 40px;
+    background-color: e74c3c;
+    color:white;
+border: none;
+border-radius: 15px;
+font-weight: bold;
+font-size: 18px;
+cursor: pointer;
+margin-top: 20px;
+opacity: 1;
+transition: 0.3s;
+}
+.content-area button:hover{
+    background-color: #ffffff;
+    color: #ac1d0e;
+}
+.logo{
+    font-size:25px;
+margin-right: auto;
+}
+aside{
+    display: flex;
+    justify-content: center;
+align-items: center;
+
+}
+aside img{
+    width: 100%;
+    max-width: 600px;
+    height:auto;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+}

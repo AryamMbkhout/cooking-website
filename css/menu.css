@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/*index*/
+body{
+width: 100%;
+min-height: 100vh;
+    background-image: url(../images/ar.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+header{
+display: flex;
+justify-content:space-between;
+align-items: center;
+/* padding: 20px 8%; */
+padding: 20px 4% 20px 8%;
+
+}
+header nav{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: -20px;
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap:60px;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: corol 0.3s;
+}
+header nav ul li a:hover{
+    color: #ac1d0e;
+}
+main{
+    flex: 1;
+    width: 100%;
+
+}
+.menu-intro h2{
+text-align: center;
+margin-bottom:2px ;
+display: block;
+}
+.menu-intro{
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 15px;
+}
+.menu-intro p{
+    margin:0 auto;
+    font-size: 20px;
+    color: #141414;
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: center;
+    /* margin-bottom: 40px; */
+
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+/* #wowslider-container1{
+    height: 400PX;
+    /* overflow: hidden !important; */
+/* display: block;
+/* position: relative; */
+/* max-width: 100%;
+margin: 0,auto; */
+/* z-index: 1; */
+/* }
+#wowslider-container1.ws_images ul{
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+}  */
